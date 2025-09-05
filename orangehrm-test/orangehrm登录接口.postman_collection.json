@@ -1,0 +1,68 @@
+{
+	"info": {
+		"_postman_id": "1135b3c7-d4c8-47c0-a5b6-72b2bd312321",
+		"name": "orangehrm登录接口",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47616256",
+		"_collection_link": "https://hao1417-8596168.postman.co/workspace/2416848a-47c2-4448-8fa7-55b1aff79a33/collection/47616256-1135b3c7-d4c8-47c0-a5b6-72b2bd312321?action=share&source=collection_link&creator=47616256"
+	},
+	"item": [
+		{
+			"name": "登录",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					},
+					{
+						"key": "Cookie",
+						"value": "orangehrmSecurityAuthentication_LoginLocationTracker=77b08a802fbde6e90308be0605125f0f; current_menu_identifier=225; orangehrm=5fj1bfrmv7t9b2sd9s4v2unn3fmll4go94rjut4o4skfc47rq8d86qgug4kqkrvolrg84d8clpr4i9h1b7cnbcamb1lenh55jmr9vejvpj5qm8pmn3ff4bnjill3u8ds",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "txtUsername",
+							"value": "hamiltonaaron",
+							"type": "text"
+						},
+						{
+							"key": "txtPassword",
+							"value": "0KKMAeqq1@p3F",
+							"type": "text"
+						},
+						{
+							"key": "login[_csrf_token]",
+							"value": "9d7302af35c89497a4a29609d0740c93",
+							"type": "text"
+						},
+						{
+							"key": "Submit",
+							"value": "LOGIN",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://orangehrm-demo-7x.orangehrmlive.com/auth/validateCredentials",
+					"protocol": "https",
+					"host": [
+						"orangehrm-demo-7x",
+						"orangehrmlive",
+						"com"
+					],
+					"path": [
+						"auth",
+						"validateCredentials"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

@@ -1,0 +1,262 @@
+{
+	"info": {
+		"_postman_id": "cee51e6b-a164-490c-a862-8e385956762b",
+		"name": "orangehrm添加员工接口",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47616256",
+		"_collection_link": "https://hao1417-8596168.postman.co/workspace/2416848a-47c2-4448-8fa7-55b1aff79a33/collection/47616256-cee51e6b-a164-490c-a862-8e385956762b?action=share&source=collection_link&creator=47616256"
+	},
+	"item": [
+		{
+			"name": "添加员工1",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Cookie",
+						"value": "orangehrmSecurityAuthentication_LoginLocationTracker=b0b49f40a71b32276c168eaeef6aba5e; current_menu_identifier=null; orangehrm=9lu18gp5li6u68o6fme2dep9l4h4ht2n299rlg51psapfhfr7taf7sdq3l2mkk7tu47fe7bk5er9to5c37mksr9dos89s6bl917kbvgt7iuod2v8uvlhiu1t8sdku1qt",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer 6ebc057ff001a2764fad96a02acc3664b04a56b0",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "autoGenerateEmployeeId",
+							"value": "true",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "deleted_at",
+							"value": "null",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "employeeId",
+							"value": "null",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "firstName",
+							"value": "hrws",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "joinedDate",
+							"value": "\"2025-09-04\"",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "lastName",
+							"value": "\"jt\"",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "locationId",
+							"value": "\"2\"",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "middleName",
+							"value": "\"\"",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "purged_at",
+							"value": "null",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "terminationId",
+							"value": "null",
+							"type": "text",
+							"disabled": true
+						}
+					]
+				},
+				"url": {
+					"raw": "https://orangehrm-demo-7x.orangehrmlive.com/api/customSessionData/wizard",
+					"protocol": "https",
+					"host": [
+						"orangehrm-demo-7x",
+						"orangehrmlive",
+						"com"
+					],
+					"path": [
+						"api",
+						"customSessionData",
+						"wizard"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "添加员工2",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer 6ebc057ff001a2764fad96a02acc3664b04a56b0",
+						"type": "text"
+					},
+					{
+						"key": "Cookie",
+						"value": "orangehrmSecurityAuthentication_LoginLocationTracker=b0b49f40a71b32276c168eaeef6aba5e; current_menu_identifier=null; orangehrm=9lu18gp5li6u68o6fme2dep9l4h4ht2n299rlg51psapfhfr7taf7sdq3l2mkk7tu47fe7bk5er9to5c37mksr9dos89s6bl917kbvgt7iuod2v8uvlhiu1t8sdku1qt",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"data\":{\"employee\":{\"autoGenerateEmployeeId\":true,\"employeeId\":null,\"firstName\":\"yf\",\"lastName\":\"k\",\"middleName\":\"\",\"locationId\":\"2\",\"joinedDate\":\"2025-09-04T00:00:00.000Z\",\"terminationId\":null,\"purged_at\":null,\"deleted_at\":null,\"emp_gender\":null,\"emp_marital_status\":null,\"nation_code\":null,\"emp_birthday\":null,\"emp_dri_lice_exp_date\":null},\"actions\":[{\"endpoint\":\"employees\",\"method\":\"POST\",\"data\":{\"firstName\":\"yf\",\"middleName\":\"\",\"lastName\":\"k\",\"locationId\":\"2\",\"joinedDate\":\"2025-09-04\",\"autoGenerateEmployeeId\":true,\"initiatePreboarding\":false,\"employeeId\":null},\"params\":{},\"extra\":{\"employee\":true}},{\"endpoint\":\"employees/<EMPNUMBER>/CustomFieldValues\",\"method\":\"PUT\",\"data\":[{\"section\":\"4\",\"values\":[{\"custom_field_id\":\"25\",\"type\":\"1\",\"value\":\"Yes\",\"extra_data\":\"Yes,No\"}]}],\"params\":{},\"extra\":{\"sectionIds\":\"4\"}}]}}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://orangehrm-demo-7x.orangehrmlive.com/api/customSessionData/wizard",
+					"protocol": "https",
+					"host": [
+						"orangehrm-demo-7x",
+						"orangehrmlive",
+						"com"
+					],
+					"path": [
+						"api",
+						"customSessionData",
+						"wizard"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "添加员工3",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer 6ebc057ff001a2764fad96a02acc3664b04a56b0",
+						"type": "text"
+					},
+					{
+						"key": "Cookie",
+						"value": "orangehrmSecurityAuthentication_LoginLocationTracker=b0b49f40a71b32276c168eaeef6aba5e; current_menu_identifier=null; orangehrm=9lu18gp5li6u68o6fme2dep9l4h4ht2n299rlg51psapfhfr7taf7sdq3l2mkk7tu47fe7bk5er9to5c37mksr9dos89s6bl917kbvgt7iuod2v8uvlhiu1t8sdku1qt",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"data\":{\"employee\":{\"autoGenerateEmployeeId\":true,\"employeeId\":null,\"firstName\":\"yf\",\"lastName\":\"k\",\"middleName\":\"\",\"locationId\":\"2\",\"joinedDate\":\"2025-09-04T00:00:00.000Z\",\"terminationId\":null,\"purged_at\":null,\"deleted_at\":null,\"emp_gender\":null,\"emp_marital_status\":null,\"nation_code\":null,\"emp_birthday\":null,\"emp_dri_lice_exp_date\":null,\"JobRecord\":{\"location_id\":\"2\",\"joined_date\":\"2025-09-04T00:00:00.000Z\"},\"locations\":{\"id\":\"2\",\"name\":\"Canadian Development Center\",\"countryCode\":\"CA\",\"time_zone\":\"America/Toronto\",\"province\":\"\",\"city\":\"Toronto\",\"address\":\"\",\"zipCode\":\"411\",\"phone\":\"+1 234456789\",\"fax\":\"\",\"notes\":\"\",\"eeo_applicable\":\"0\",\"country\":{\"cou_code\":\"CA\",\"name\":\"CANADA\",\"cou_name\":\"Canada\",\"iso3\":\"CAN\",\"numcode\":\"124\"},\"numberOfEmployees\":\"20\"},\"flsa_exempt\":0},\"actions\":[{\"endpoint\":\"employees\",\"method\":\"POST\",\"data\":{\"firstName\":\"yf\",\"middleName\":\"\",\"lastName\":\"k\",\"locationId\":\"2\",\"joinedDate\":\"2025-09-04\",\"autoGenerateEmployeeId\":true,\"initiatePreboarding\":false,\"employeeId\":null},\"params\":{},\"extra\":{\"employee\":true}},{\"endpoint\":\"employees/<EMPNUMBER>/CustomFieldValues\",\"method\":\"PUT\",\"data\":[{\"section\":\"4\",\"values\":[{\"custom_field_id\":\"25\",\"type\":\"1\",\"value\":\"Yes\",\"extra_data\":\"Yes,No\"}]}],\"params\":{},\"extra\":{\"sectionIds\":\"4\"}},{\"endpoint\":\"employees/<EMPNUMBER>\",\"method\":\"PATCH\",\"data\":{\"firstName\":\"yf\",\"middleName\":\"\",\"lastName\":\"k\",\"emp_gender\":null,\"emp_marital_status\":null,\"nation_code\":null,\"emp_birthday\":null,\"emp_dri_lice_exp_date\":null},\"params\":{},\"extra\":{\"employee\":true}}],\"customFieldValue\":{\"4\":{\"25\":\"Yes\"}}}}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://orangehrm-demo-7x.orangehrmlive.com/api/customSessionData/wizard",
+					"protocol": "https",
+					"host": [
+						"orangehrm-demo-7x",
+						"orangehrmlive",
+						"com"
+					],
+					"path": [
+						"api",
+						"customSessionData",
+						"wizard"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "添加员工4",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer 6ebc057ff001a2764fad96a02acc3664b04a56b0",
+						"type": "text"
+					},
+					{
+						"key": "Cookie",
+						"value": "orangehrmSecurityAuthentication_LoginLocationTracker=b0b49f40a71b32276c168eaeef6aba5e; current_menu_identifier=null; orangehrm=9lu18gp5li6u68o6fme2dep9l4h4ht2n299rlg51psapfhfr7taf7sdq3l2mkk7tu47fe7bk5er9to5c37mksr9dos89s6bl917kbvgt7iuod2v8uvlhiu1t8sdku1qt",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"data\":{\"employee\":{\"autoGenerateEmployeeId\":true,\"employeeId\":null,\"firstName\":\"yf\",\"lastName\":\"k\",\"middleName\":\"\",\"locationId\":\"2\",\"joinedDate\":\"2025-09-04T00:00:00.000Z\",\"terminationId\":null,\"purged_at\":null,\"deleted_at\":null,\"emp_gender\":null,\"emp_marital_status\":null,\"nation_code\":null,\"emp_birthday\":null,\"emp_dri_lice_exp_date\":null,\"JobRecord\":{\"location_id\":\"2\",\"joined_date\":\"2025-09-04T00:00:00.000Z\"},\"locations\":{\"id\":\"2\",\"name\":\"Canadian Development Center\",\"countryCode\":\"CA\",\"time_zone\":\"America/Toronto\",\"province\":\"\",\"city\":\"Toronto\",\"address\":\"\",\"zipCode\":\"411\",\"phone\":\"+1 234456789\",\"fax\":\"\",\"notes\":\"\",\"eeo_applicable\":\"0\",\"country\":{\"cou_code\":\"CA\",\"name\":\"CANADA\",\"cou_name\":\"Canada\",\"iso3\":\"CAN\",\"numcode\":\"124\"},\"numberOfEmployees\":\"20\"},\"flsa_exempt\":0},\"actions\":[{\"endpoint\":\"employees\",\"method\":\"POST\",\"data\":{\"firstName\":\"yf\",\"middleName\":\"\",\"lastName\":\"k\",\"locationId\":\"2\",\"joinedDate\":\"2025-09-04\",\"autoGenerateEmployeeId\":true,\"initiatePreboarding\":false,\"employeeId\":null},\"params\":{},\"extra\":{\"employee\":true}},{\"endpoint\":\"employees/<EMPNUMBER>/CustomFieldValues\",\"method\":\"PUT\",\"data\":[{\"section\":\"4\",\"values\":[{\"custom_field_id\":\"25\",\"type\":\"1\",\"value\":\"Yes\",\"extra_data\":\"Yes,No\"}]}],\"params\":{},\"extra\":{\"sectionIds\":\"4\"}},{\"endpoint\":\"employees/<EMPNUMBER>\",\"method\":\"PATCH\",\"data\":{\"firstName\":\"yf\",\"middleName\":\"\",\"lastName\":\"k\",\"emp_gender\":null,\"emp_marital_status\":null,\"nation_code\":null,\"emp_birthday\":null,\"emp_dri_lice_exp_date\":null},\"params\":{},\"extra\":{\"employee\":true}},{\"endpoint\":\"employees/<EMPNUMBER>/job\",\"method\":\"PATCH\",\"data\":{\"joined_date\":\"2025-09-04\",\"probation_end_date\":null,\"date_of_permanency\":null,\"job_title_id\":\"\",\"employment_status_id\":\"\",\"job_category_id\":\"\",\"subunit_id\":\"\",\"location_id\":\"2\",\"work_schedule_id\":\"3\",\"cost_centre_id\":null,\"has_contract_details\":\"1\",\"contract_start_date\":null,\"contract_end_date\":null,\"comment\":\"\",\"effective_date\":\"2025-09-04\",\"event_id\":\"1\"},\"params\":{},\"extra\":{\"employeeJobWizardRecord\":true}},{\"endpoint\":\"employeeOnboarding/<EMPNUMBER>/create\",\"method\":\"POST\",\"data\":{\"data\":{\"eventTemplate\":\"-1\",\"owners\":[],\"dueDate\":\"2025-09-19\"}},\"params\":{},\"extra\":{}}],\"customFieldValue\":{\"4\":{\"25\":\"Yes\"}},\"employeeJobRecord\":{\"joined_date\":\"2025-09-04\",\"probation_end_date\":null,\"date_of_permanency\":null,\"job_title_id\":\"\",\"employment_status_id\":\"\",\"job_category_id\":\"\",\"subunit_id\":\"\",\"location_id\":\"2\",\"work_schedule_id\":\"3\",\"cost_centre_id\":null,\"has_contract_details\":\"1\",\"contract_start_date\":null,\"contract_end_date\":null,\"comment\":\"\",\"effective_date\":\"2025-09-04\",\"event_id\":\"1\"},\"onboarding\":{\"eventTemplate\":\"-1\",\"owners\":[],\"dueDate\":\"2025-09-19\"}}}"
+				},
+				"url": {
+					"raw": "https://orangehrm-demo-7x.orangehrmlive.com/api/customSessionData/wizard",
+					"protocol": "https",
+					"host": [
+						"orangehrm-demo-7x",
+						"orangehrmlive",
+						"com"
+					],
+					"path": [
+						"api",
+						"customSessionData",
+						"wizard"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
